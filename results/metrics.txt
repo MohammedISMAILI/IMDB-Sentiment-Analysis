@@ -1,0 +1,9 @@
+IMDB Sentiment Analysis – MLP Results
+Test Accuracy: 0.6999
+Precision: 0.6520
+Recall: 0.8573
+F1 Score: 0.7407
+
+Confusion Matrix:
+[[2034 1716]
+ [ 535 3215]]
